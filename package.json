@@ -77,17 +77,17 @@
 		"g": "run-s prepublishOnly format:all osv-scan"
 	},
 	"dependencies": {
-		"vite": "8.3.5"
+		"vite": "8.3.8"
 	},
 	"devDependencies": {
 		"@heiwa4126/clean-publish-scripts": "^0.0.6",
 		"@hono/node-server": "^2.1.8",
 		"@types/node": "^26.6.6",
-		"@vitest/coverage-v8": "5.0.5",
+		"@vitest/coverage-v8": "5.1.1",
 		"hono": "^4.13.18",
 		"husky": "^9.1.7",
 		"npm-run-all2": "^9.0.4",
-		"oxfmt": "^0.74.0",
+		"oxfmt": "^0.80.0",
 		"oxlint": "^1.93.0",
 		"tsdown": "^0.23.7",
 		"tsx": "^4.23.15",
