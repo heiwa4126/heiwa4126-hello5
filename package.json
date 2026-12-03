@@ -74,7 +74,8 @@
 		"lizard:all": "lizard -EDuplicate .",
 		"smells:all": "qlty smells --all --quiet",
 		"qlty": "qlty metrics --functions --all --quiet",
-		"g": "run-s prepublishOnly format:all osv-scan"
+		"g": "run-s prepublishOnly format:all osv-scan",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"vite": "8.3.8"
